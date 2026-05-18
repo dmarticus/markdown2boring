@@ -7,10 +7,21 @@ imessage, sms, plain-text email, push notifs — none of them render markdown. s
 ## install
 
 ```sh
-npm install markdown2boring
+npm install markdown2boring          # library
+npm install -g markdown2boring       # cli
 ```
 
-## use
+## use (cli)
+
+```sh
+pbpaste | markdown2boring | pbcopy   # round-trip via clipboard
+markdown2boring notes.md             # from a file
+echo "**bold**" | markdown2boring    # one-shot
+```
+
+run with no args on a tty to see the help text.
+
+## use (library)
 
 ```ts
 import { markdownToBoring } from "markdown2boring";

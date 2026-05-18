@@ -1,6 +1,6 @@
 {
   "name": "markdown2boring",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "convert markdown to plaintext for all your boring channels",
   "type": "module",
   "exports": {
@@ -11,11 +11,15 @@
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "bin": {
+    "markdown2boring": "./dist/cli.js"
+  },
   "files": [
     "dist"
   ],
   "scripts": {
     "build": "tsup",
+    "postbuild": "chmod +x dist/cli.js",
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
